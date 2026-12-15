@@ -1,4 +1,4 @@
-# @modapi-ai/n8n-nodes-modapi
+# @modapi/n8n-nodes-modapi
 
 This is an n8n community node package. It lets you use [ModAPI](https://modapi.ai) in your n8n workflows.
 
@@ -10,7 +10,7 @@ ModAPI is a cheap LLM API gateway. One API key covers GPT, Claude, Gemini, DeepS
 
 ## Installation
 
-Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and enter `@modapi-ai/n8n-nodes-modapi` as the package name.
+Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and enter `@modapi/n8n-nodes-modapi` as the package name.
 
 ## Nodes
 

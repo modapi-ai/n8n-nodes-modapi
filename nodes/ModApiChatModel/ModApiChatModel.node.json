@@ -1,5 +1,5 @@
 {
-	"node": "@modapi-ai/n8n-nodes-modapi.modApiChatModel",
+	"node": "@modapi/n8n-nodes-modapi.modApiChatModel",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["AI"],
