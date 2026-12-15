@@ -1,0 +1,22 @@
+{
+	"node": "@modapi-ai/n8n-nodes-modapi.modApiChatModel",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["AI"],
+	"subcategories": {
+		"AI": ["Language Models"],
+		"Language Models": ["Chat Models (Recommended)"]
+	},
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/modapi-ai/n8n-nodes-modapi?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://modapi.ai/docs/integrations/n8n"
+			}
+		]
+	}
+}
