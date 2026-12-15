@@ -1,0 +1,31 @@
+# Runs n8n's official community package scanner against the published package.
+# Start it by hand from the Actions tab (Run workflow) after a release.
+name: Scan published package
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Package version to scan (blank = latest)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24'
+
+      - name: Run @n8n/scan-community-package
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          pkg="@modapi/n8n-nodes-modapi"
+          [ -n "$VERSION" ] && pkg="$pkg@$VERSION"
+          npx -y @n8n/scan-community-package@1.6.1 "$pkg"
